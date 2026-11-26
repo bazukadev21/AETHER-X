@@ -1,0 +1,6 @@
+{
+  "name": "AETHER-X",
+  "description": "Emulador profesional de Android para PC - Tus juegos móviles. Potencia de escritorio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
